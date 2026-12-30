@@ -1,0 +1,6 @@
+{
+  "name": "Cel & Frame",
+  "description": "A personal studio board for posting, organizing, and developing animation ideas, loglines, visual palettes, and story beats.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
